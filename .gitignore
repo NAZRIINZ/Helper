@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+.vite/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+
+# Uploads & temporary files
+uploads/
+tmp/
+
+# Database files
+*.sqlite
+*.sqlite3

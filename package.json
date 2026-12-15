@@ -1,0 +1,21 @@
+{
+  "name": "the-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "THE HELPER — Panchayat-Level Service Aggregator & Franchise Management Platform for Kerala",
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "dev:backend": "npm --workspace=backend run dev",
+    "dev:web": "npm --workspace=web run dev",
+    "build:backend": "npm --workspace=backend run build",
+    "build:web": "npm --workspace=web run build",
+    "test:backend": "npm --workspace=backend test",
+    "prisma:generate": "npm --workspace=backend run prisma:generate",
+    "prisma:migrate": "npm --workspace=backend run prisma:migrate",
+    "prisma:seed": "npm --workspace=backend run prisma:seed"
+  }
+}
